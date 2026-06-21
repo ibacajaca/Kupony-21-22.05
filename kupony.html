@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Destylacja kuponów MŚ</title>
+<style>
+  :root{
+    --purple:#7c3aed; --purple-bg:#f3edff;
+    --green:#16a34a;  --green-bg:#e9f9ef;
+    --black:#111827;  --black-bg:#f3f4f6;
+    --red:#dc2626;    --red-bg:#fdeaea;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:#0f1115;color:#e5e7eb;line-height:1.5;
+    padding:18px;max-width:760px;margin:0 auto;
+  }
+  h1{font-size:22px;margin-bottom:4px;color:#fff}
+  .sub{color:#9ca3af;font-size:13px;margin-bottom:20px}
+  .tier{margin:26px 0 12px;font-size:15px;font-weight:800;letter-spacing:.5px;text-transform:uppercase}
+  .tier.purple{color:var(--purple)}
+  .tier.green{color:var(--green)}
+  .tier.black{color:#d1d5db}
+  .tier.red{color:var(--red)}
+
+  .card{
+    border-radius:14px;padding:14px 16px;margin-bottom:12px;
+    border-left:6px solid;background:#fff;color:#111827;
+    box-shadow:0 1px 3px rgba(0,0,0,.4);
+  }
+  .card.purple{border-color:var(--purple);background:var(--purple-bg)}
+  .card.green{border-color:var(--green);background:var(--green-bg)}
+  .card.black{border-color:var(--black);background:var(--black-bg)}
+  .card.red{border-color:var(--red);background:var(--red-bg)}
+
+  .card-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:8px}
+  .card-title{font-size:15px;font-weight:800}
+  .card.purple .card-title{color:var(--purple)}
+  .card.green .card-title{color:var(--green)}
+  .card.black .card-title{color:var(--black)}
+  .card.red .card-title{color:var(--red)}
+
+  .odds{
+    font-size:14px;font-weight:800;color:#fff;padding:4px 10px;border-radius:999px;white-space:nowrap;
+  }
+  .card.purple .odds{background:var(--purple)}
+  .card.green .odds{background:var(--green)}
+  .card.black .odds{background:var(--black)}
+  .card.red .odds{background:var(--red)}
+
+  .match{margin:8px 0 2px;font-weight:700;font-size:14px;color:#111827}
+  .time{font-weight:500;color:#6b7280;font-size:12px}
+  .pick{margin-left:14px;font-size:13.5px;color:#374151;padding:1px 0}
+  .pick b{color:#111827}
+
+  .note{font-size:13px;color:#4b5563;margin-top:4px}
+  .red-item{font-size:13.5px;color:#7f1d1d;margin:4px 0;padding-left:4px}
+  .legend{font-size:12px;color:#9ca3af;margin-top:24px;border-top:1px solid #2a2e37;padding-top:12px}
+</style>
+</head>
+<body>
+
+<h1>🎯 Destylacja kuponów MŚ</h1>
+<div class="sub">49 propozycji → 17 grywalnych unikalnych. Ułożone od najlepszych do najgorszych. Kursy orientacyjne — potwierdź w BetBuilderze.</div>
+
+<!-- ===================== PURPLE ===================== -->
+<div class="tier purple">🟣 Fioletowe — TOP (max szansa + czyste rynki + value)</div>
+
+<div class="card purple">
+  <div class="card-head"><span class="card-title">Konsensus faworytów</span><span class="odds">~3.11</span></div>
+  <div class="match">Hiszpania – Arabia Saudyjska <span class="time">18:00</span></div>
+  <div class="pick">Zwycięzca: <b>Hiszpania</b></div>
+  <div class="pick">Liczba goli: <b>powyżej 2.5</b></div>
+  <div class="match">Belgia – Iran <span class="time">21:00</span></div>
+  <div class="pick">Zwycięzca: <b>Belgia</b></div>
+  <div class="pick">Liczba goli: <b>powyżej 2.5</b></div>
+</div>
+
+<div class="card purple">
+  <div class="card-head"><span class="card-title">Klasyk AKO3</span><span class="odds">~4.04</span></div>
+  <div class="match">Hiszpania – Arabia Saudyjska <span class="time">18:00</span></div>
+  <div class="pick">Zwycięzca: <b>Hiszpania</b></div>
+  <div class="pick">Liczba goli: <b>powyżej 1.5</b></div>
+  <div class="match">Belgia – Iran <span class="time">21:00</span></div>
+  <div class="pick">Zwycięzca: <b>Belgia</b></div>
+  <div class="pick">Liczba goli: <b>powyżej 1.5</b></div>
+  <div class="match">Urugwaj – W. Zielonego Przylądka <span class="time">00:00</span></div>
+  <div class="pick">Zwycięzca: <b>Urugwaj</b></div>
+  <div class="pick">Liczba goli: <b>poniżej 3.5</b></div>
+</div>
+
+<!-- ===================== GREEN ===================== -->
+<div class="tier green">🟢 Zielone — drugie najlepsze (solidne, bezpieczne)</div>
+
+<div class="card green">
+  <div class="card-head"><span class="card-title">Wczesny — czyste konto</span><span class="odds">~3.05</span></div>
+  <div class="match">Hiszpania – Arabia Saudyjska <span class="time">18:00</span></div>
+  <div class="pick">Zwycięzca: <b>Hiszpania</b></div>
+  <div class="pick">Obie strzelą: <b>Nie (czyste konto)</b></div>
+  <div class="match">Belgia – Iran <span class="time">21:00</span></div>
+  <div class="pick">Podwójna szansa: <b>Belgia lub remis (1X)</b></div>
+  <div class="pick">Liczba goli: <b>powyżej 2.5</b></div>
+</div>
+
+<div class="card green">
+  <div class="card-head"><span class="card-title">Mix — asekuracja nocna</span><span class="odds">~3.22</span></div>
+  <div class="match">Hiszpania – Arabia Saudyjska <span class="time">18:00</span></div>
+  <div class="pick">Zwycięzca: <b>Hiszpania</b></div>
+  <div class="pick">Obie strzelą: <b>Nie (czyste konto)</b></div>
+  <div class="match">Nowa Zelandia – Egipt <span class="time">03:00</span></div>
+  <div class="pick">Podwójna szansa: <b>remis lub Egipt (X2)</b></div>
+  <div class="pick">Liczba goli: <b>poniżej 2.5</b></div>
+</div>
+
+<div class="card green">
+  <div class="card-head"><span class="card-title">Nocny defensywny</span><span class="odds">~3.52</span></div>
+  <div class="match">Urugwaj – W. Zielonego Przylądka <span class="time">00:00</span></div>
+  <div class="pick">Zwycięzca: <b>Urugwaj</b></div>
+  <div class="pick">Liczba goli: <b>poniżej 3.5</b></div>
+  <div class="match">Nowa Zelandia – Egipt <span class="time">03:00</span></div>
+  <div class="pick">Podwójna szansa: <b>remis lub Egipt (X2)</b></div>
+  <div class="pick">Liczba goli: <b>poniżej 2.5</b></div>
+</div>
+
+<div class="card green">
+  <div class="card-head"><span class="card-title">Nocny under — czysty</span><span class="odds">~3.78</span></div>
+  <div class="match">Urugwaj – W. Zielonego Przylądka <span class="time">00:00</span></div>
+  <div class="pick">Zwycięzca: <b>Urugwaj</b></div>
+  <div class="pick">Liczba goli: <b>poniżej 3.5</b></div>
+  <div class="match">Nowa Zelandia – Egipt <span class="time">03:00</span></div>
+  <div class="pick">Zwycięzca: <b>Egipt</b></div>
+  <div class="pick">Liczba goli: <b>poniżej 3.5</b></div>
+</div>
+
+<div class="card green">
+  <div class="card-head"><span class="card-title">Asekuracyjny AKO4</span><span class="odds">~3.84</span></div>
+  <div class="match">Hiszpania – Arabia Saudyjska <span class="time">18:00</span></div>
+  <div class="pick">Zwycięzca: <b>Hiszpania</b></div>
+  <div class="pick">Liczba goli: <b>poniżej 4.5</b></div>
+  <div class="match">Belgia – Iran <span class="time">21:00</span></div>
+  <div class="pick">Podwójna szansa: <b>Belgia lub remis (1X)</b></div>
+  <div class="pick">Liczba goli: <b>powyżej 1.5</b></div>
+  <div class="match">Urugwaj – W. Zielonego Przylądka <span class="time">00:00</span></div>
+  <div class="pick">Podwójna szansa: <b>Urugwaj lub remis (1X)</b></div>
+  <div class="pick">Liczba goli: <b>poniżej 3.5</b></div>
+  <div class="match">Nowa Zelandia – Egipt <span class="time">03:00</span></div>
+  <div class="pick">Podwójna szansa: <b>remis lub Egipt (X2)</b></div>
+  <div class="pick">Liczba goli: <b>poniżej 3.5</b></div>
+</div>
+
+<div class="card green">
+  <div class="card-head"><span class="card-title">Asekuracyjny AKO4 — value</span><span class="odds">~5.62</span></div>
+  <div class="match">Hiszpania – Arabia Saudyjska <span class="time">18:00</span></div>
+  <div class="pick">Zwycięzca: <b>Hiszpania</b></div>
+  <div class="pick">Liczba goli: <b>powyżej 1.5</b></div>
+  <div class="match">Belgia – Iran <span class="time">21:00</span></div>
+  <div class="pick">Podwójna szansa: <b>Belgia lub remis (1X)</b></div>
+  <div class="pick">Liczba goli: <b>powyżej 1.5</b></div>
+  <div class="match">Urugwaj – W. Zielonego Przylądka <span class="time">00:00</span></div>
+  <div class="pick">Podwójna szansa: <b>Urugwaj lub remis (1X)</b></div>
+  <div class="pick">Liczba goli: <b>poniżej 3.5</b></div>
+  <div class="match">Nowa Zelandia – Egipt <span class="time">03:00</span></div>
+  <div class="pick">Zwycięzca: <b>Egipt</b></div>
+  <div class="pick">Liczba goli: <b>powyżej 1.5</b></div>
+</div>
+
+<!-- ===================== BLACK ===================== -->
+<div class="tier black">⚫ Czarne — średniaki (większe ryzyko, lepsze value jak wejdzie)</div>
+
+<div class="card black">
+  <div class="card-head"><span class="card-title">Nocny — czyste konto + gole</span><span class="odds">~3.15</span></div>
+  <div class="match">Urugwaj – W. Zielonego Przylądka <span class="time">00:00</span></div>
+  <div class="pick">Zwycięzca: <b>Urugwaj</b></div>
+  <div class="pick">Obie strzelą: <b>Nie (czyste konto)</b></div>
+  <div class="match">Nowa Zelandia – Egipt <span class="time">03:00</span></div>
+  <div class="pick">Podwójna szansa: <b>remis lub Egipt (X2)</b></div>
+  <div class="pick">Liczba goli: <b>powyżej 1.5</b></div>
+</div>
+
+<div class="card black">
+  <div class="card-head"><span class="card-title">Nocni faworyci</span><span class="odds">~3.40</span></div>
+  <div class="match">Urugwaj – W. Zielonego Przylądka <span class="time">00:00</span></div>
+  <div class="pick">Zwycięzca: <b>Urugwaj</b></div>
+  <div class="pick">Obie strzelą: <b>Nie</b></div>
+  <div class="match">Nowa Zelandia – Egipt <span class="time">03:00</span></div>
+  <div class="pick">Zwycięzca: <b>Egipt</b></div>
+</div>
+
+<div class="card black">
+  <div class="card-head"><span class="card-title">Nocny ofensywny</span><span class="odds">~3.59</span></div>
+  <div class="match">Urugwaj – W. Zielonego Przylądka <span class="time">00:00</span></div>
+  <div class="pick">Zwycięzca: <b>Urugwaj</b></div>
+  <div class="pick">Liczba goli: <b>powyżej 1.5</b></div>
+  <div class="match">Nowa Zelandia – Egipt <span class="time">03:00</span></div>
+  <div class="pick">Zwycięzca: <b>Egipt</b></div>
+  <div class="pick">Liczba goli: <b>powyżej 1.5</b></div>
+</div>
+
+<div class="card black">
+  <div class="card-head"><span class="card-title">Mix AKO3</span><span class="odds">~4.55</span></div>
+  <div class="match">Hiszpania – Arabia Saudyjska <span class="time">18:00</span></div>
+  <div class="pick">Liczba goli: <b>powyżej 2.5</b></div>
+  <div class="match">Urugwaj – W. Zielonego Przylądka <span class="time">00:00</span></div>
+  <div class="pick">Liczba goli: <b>poniżej 2.5</b></div>
+  <div class="match">Nowa Zelandia – Egipt <span class="time">03:00</span></div>
+  <div class="pick">Zwycięzca: <b>Egipt</b></div>
+</div>
+
+<div class="card black">
+  <div class="card-head"><span class="card-title">AKO3 value</span><span class="odds">~4.59</span></div>
+  <div class="match">Belgia – Iran <span class="time">21:00</span></div>
+  <div class="pick">Zwycięzca: <b>Belgia</b></div>
+  <div class="pick">Liczba goli: <b>powyżej 1.5</b></div>
+  <div class="match">Urugwaj – W. Zielonego Przylądka <span class="time">00:00</span></div>
+  <div class="pick">Zwycięzca: <b>Urugwaj</b></div>
+  <div class="match">Nowa Zelandia – Egipt <span class="time">03:00</span></div>
+  <div class="pick">Podwójna szansa: <b>remis lub Egipt (X2)</b></div>
+  <div class="pick">Liczba goli: <b>poniżej 2.5</b></div>
+</div>
+
+<div class="card black">
+  <div class="card-head"><span class="card-title">Mix — czyste konto + nocny faworyt</span><span class="odds">~4.64</span></div>
+  <div class="match">Hiszpania – Arabia Saudyjska <span class="time">18:00</span></div>
+  <div class="pick">Zwycięzca: <b>Hiszpania</b></div>
+  <div class="pick">Obie strzelą: <b>Nie</b></div>
+  <div class="match">Nowa Zelandia – Egipt <span class="time">03:00</span></div>
+  <div class="pick">Zwycięzca: <b>Egipt</b></div>
+  <div class="pick">Liczba goli: <b>poniżej 2.5</b></div>
+</div>
+
+<div class="card black">
+  <div class="card-head"><span class="card-title">All unders AKO3</span><span class="odds">~4.74</span></div>
+  <div class="match">Hiszpania – Arabia Saudyjska <span class="time">18:00</span></div>
+  <div class="pick">Obie strzelą: <b>Nie</b></div>
+  <div class="pick">Liczba goli: <b>poniżej 3.5</b></div>
+  <div class="match">Urugwaj – W. Zielonego Przylądka <span class="time">00:00</span></div>
+  <div class="pick">Liczba goli: <b>poniżej 2.5</b></div>
+  <div class="match">Nowa Zelandia – Egipt <span class="time">03:00</span></div>
+  <div class="pick">Liczba goli: <b>poniżej 2.5</b></div>
+</div>
+
+<div class="card black">
+  <div class="card-head"><span class="card-title">Nocny tight unders</span><span class="odds">~5.37</span></div>
+  <div class="match">Urugwaj – W. Zielonego Przylądka <span class="time">00:00</span></div>
+  <div class="pick">Zwycięzca: <b>Urugwaj</b></div>
+  <div class="pick">Liczba goli: <b>poniżej 2.5</b></div>
+  <div class="match">Nowa Zelandia – Egipt <span class="time">03:00</span></div>
+  <div class="pick">Zwycięzca: <b>Egipt</b></div>
+  <div class="pick">Liczba goli: <b>poniżej 3.5</b></div>
+</div>
+
+<!-- ===================== RED ===================== -->
+<div class="tier red">🔴 Czerwone — no-no (niegrywalne / pułapki)</div>
+<div class="card red">
+  <div class="red-item">⛔ Kupony na <b>rzuty rożne Hiszpanii / Arabii</b> — rynek nie istnieje, niegrywalne.</div>
+  <div class="red-item">⛔ Kupony na <b>dwóch konkretnych strzelców</b> (Lukaku+Salah, Oyarzabal+Lukaku, Yamal) — ogromna wariancja.</div>
+  <div class="red-item">⛔ Kupony z <b>liniami kartek w Belgia–Iran</b> — loteria sędziowska (Iran sfrustrowany + ostra Belgia).</div>
+  <div class="red-item">⛔ Kupony <b>egzotyczne</b> (HT/FT Urugwaj/Urugwaj, auty, faule) — rynki-pułapki, niska realna szansa.</div>
+</div>
+
+<div class="legend">
+  🟣 TOP &nbsp;·&nbsp; 🟢 Solidne &nbsp;·&nbsp; ⚫ Średniaki (value) &nbsp;·&nbsp; 🔴 Odpada<br>
+  Graj odpowiedzialnie — to freebety, ale stawiaj tylko w ramach zabawy. 18+.
+</div>
+
+</body>
+</html>
