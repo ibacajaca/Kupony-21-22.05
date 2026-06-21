@@ -3,150 +3,77 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Plan na wieczór — strategia freebetów</title>
+<title>Betters — dziś wieczór</title>
 <style>
-  :root{
-    --purple:#7c3aed; --purple-bg:#f3edff;
-    --green:#16a34a;  --green-bg:#e9f9ef;
-    --amber:#d97706;  --amber-bg:#fff4e5;
-    --red:#dc2626;    --red-bg:#fdeaea;
-  }
+  :root{--purple:#7c3aed;--purple-bg:#f3edff;--green:#16a34a;--green-bg:#e9f9ef;--red:#dc2626;--red-bg:#fdeaea}
   *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-    background:#0f1115;color:#e5e7eb;line-height:1.5;padding:18px;max-width:780px;margin:0 auto}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#0f1115;color:#e5e7eb;line-height:1.5;padding:18px;max-width:760px;margin:0 auto}
   h1{font-size:22px;color:#fff;margin-bottom:2px}
   .sub{color:#9ca3af;font-size:13px;margin-bottom:18px}
-  .tier{margin:26px 0 12px;font-size:15px;font-weight:800;letter-spacing:.4px;text-transform:uppercase}
-  .tier.purple{color:var(--purple)} .tier.green{color:var(--green)}
-  .tier.amber{color:var(--amber)} .tier.red{color:var(--red)}
-
-  .alert{border-radius:12px;padding:13px 15px;margin-bottom:14px;font-size:13.5px;border-left:6px solid}
-  .alert.warn{background:#241a08;border-color:var(--amber);color:#fcd9a3}
-  .alert.info{background:#0e1f17;border-color:var(--green);color:#bff0d0}
-
-  table{width:100%;border-collapse:collapse;margin:6px 0 4px;font-size:13px;background:#fff;border-radius:10px;overflow:hidden}
-  th,td{padding:8px 10px;text-align:left;color:#111827;border-bottom:1px solid #eee}
-  th{background:#111827;color:#fff;font-size:12px}
-  .g-safe{color:#15803d;font-weight:700}
-  .g-mid{color:#b45309;font-weight:700}
-  .g-risk{color:#b91c1c;font-weight:700}
-
+  .tier{margin:24px 0 12px;font-size:15px;font-weight:800;letter-spacing:.4px;text-transform:uppercase}
+  .tier.purple{color:var(--purple)}.tier.green{color:var(--green)}.tier.red{color:var(--red)}
+  .alert{border-radius:12px;padding:13px 15px;margin-bottom:14px;font-size:13.5px;border-left:6px solid;background:#241a08;border-color:#d97706;color:#fcd9a3}
   .card{border-radius:14px;padding:14px 16px;margin-bottom:12px;border-left:6px solid;background:#fff;color:#111827;box-shadow:0 1px 3px rgba(0,0,0,.4)}
   .card.purple{border-color:var(--purple);background:var(--purple-bg)}
   .card.green{border-color:var(--green);background:var(--green-bg)}
   .card.red{border-color:var(--red);background:var(--red-bg)}
-  .card-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:8px}
+  .card-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;gap:8px}
   .card-title{font-size:15px;font-weight:800}
-  .card.purple .card-title{color:var(--purple)} .card.green .card-title{color:var(--green)} .card.red .card-title{color:var(--red)}
-  .tag{font-size:11px;font-weight:700;color:#fff;padding:3px 8px;border-radius:999px}
-  .card.purple .tag{background:var(--purple)} .card.green .tag{background:var(--green)}
+  .card.purple .card-title{color:var(--purple)}.card.green .card-title{color:var(--green)}.card.red .card-title{color:var(--red)}
+  .tag{font-size:11px;font-weight:700;color:#fff;padding:3px 8px;border-radius:999px;display:inline-block;margin-bottom:6px}
+  .card.purple .tag{background:var(--purple)}.card.green .tag{background:var(--green)}
   .odds{font-size:14px;font-weight:800;color:#fff;padding:4px 10px;border-radius:999px;white-space:nowrap}
-  .card.purple .odds{background:var(--purple)} .card.green .odds{background:var(--green)}
+  .card.purple .odds{background:var(--purple)}.card.green .odds{background:var(--green)}
   .match{margin:8px 0 2px;font-weight:700;font-size:14px;color:#111827}
   .time{font-weight:500;color:#6b7280;font-size:12px}
   .pick{margin-left:14px;font-size:13.5px;color:#374151}
   .pick b{color:#111827}
+  .why{font-size:12.5px;color:#4b5563;margin-top:8px;border-top:1px dashed #ccc;padding-top:6px}
   .red-item{font-size:13.5px;color:#7f1d1d;margin:5px 0}
-  .verdict{background:#15161c;border:1px solid #2a2e37;border-radius:12px;padding:14px 16px;margin-top:8px;font-size:14px;color:#e5e7eb}
-  .verdict b{color:#fff}
   .legend{font-size:12px;color:#9ca3af;margin-top:22px;border-top:1px solid #2a2e37;padding-top:12px}
 </style>
 </head>
 <body>
 
-<h1>🎯 Plan na wieczór — strategia freebetów</h1>
-<div class="sub">Aktualizacja po starcie meczu Hiszpanii. Kursy/handicapy orientacyjne — potwierdź w BetBuilderze.</div>
+<h1>🎯 Betters — kupony na dziś (SNR)</h1>
+<div class="sub">Wyciąg z 49 propozycji (Gemini). Tylko dzisiejsze mecze. Kursy orientacyjne — potwierdź u bukmachera.</div>
 
-<div class="alert warn">⚠️ <b>Hiszpania już gra</b> — odpada z nowych kuponów. &nbsp;⚠️ <b>Masz już 4 kupony na Belgię (1X/wygrana)</b> → nie dokładaj więcej. Belgia–Iran to tylko 11 oczek różnicy w FIFA = najbardziej wyrównany mecz. Dywersyfikuj poza Belgię.</div>
+<div class="alert">⚠️ <b>Hiszpania już gra</b> → odpada. &nbsp;⚠️ <b>Belgia pomijana</b> — masz już 4 kupony zależne od tego meczu. Zostają najpewniejsze: <b>Urugwaj</b> (FIFA 16 vs 67) i <b>Egipt</b> (29 vs 85).</div>
 
-<div class="tier">📊 Różnice w rankingu FIFA + ryzyko</div>
-<table>
-  <tr><th>Mecz</th><th>Ranking</th><th>Ocena</th></tr>
-  <tr><td>Urugwaj – Cape Verde</td><td>16 vs 67</td><td class="g-safe">Najpewniej</td></tr>
-  <tr><td>Egipt – Nowa Zelandia</td><td>29 vs 85</td><td class="g-safe">Pewny faworyt</td></tr>
-  <tr><td>Francja – Irak (jutro)</td><td>3 vs 57</td><td class="g-safe">Pewniak</td></tr>
-  <tr><td>Argentyna – Austria (jutro)</td><td>1 vs 24</td><td class="g-safe">Pewniak</td></tr>
-  <tr><td>Jordania – Algieria (jutro)</td><td>63 vs 28</td><td class="g-mid">Średnie</td></tr>
-  <tr><td>Belgia – Iran (dziś)</td><td>różnica 11</td><td class="g-mid">Wyrównany — już przeładowany</td></tr>
-  <tr><td>Norwegia – Senegal (jutro)</td><td>31 vs 15</td><td class="g-risk">Rzut monetą — omijać</td></tr>
-</table>
-
-<div class="tier purple">🟣 DZIŚ WIECZÓR — 2 kupony (betters.pl, SNR) · bez Belgii</div>
-
+<div class="tier purple">🟣 BETTERS #1 — najpewniejszy</div>
 <div class="card purple">
-  <div class="card-head"><span class="card-title">Banker Urugwaj</span><span class="odds">~3.0</span></div>
-  <span class="tag">FREEBET BETTERS #1</span>
+  <div class="card-head"><span class="card-title">Nocny defensywny</span><span class="odds">~3.52</span></div>
+  <span class="tag">FREEBET SNR</span>
+  <div class="match">Urugwaj – W. Zielonego Przylądka <span class="time">00:00</span></div>
+  <div class="pick">Zwycięzca: <b>Urugwaj</b></div>
+  <div class="pick">Liczba goli: <b>poniżej 3.5</b></div>
+  <div class="match">Nowa Zelandia – Egipt <span class="time">03:00</span></div>
+  <div class="pick">Podwójna szansa: <b>remis lub Egipt (X2)</b></div>
+  <div class="pick">Liczba goli: <b>poniżej 2.5</b></div>
+  <div class="why">Stawia na pewnych faworytów + mało goli, a Egipt dodatkowo zabezpieczony przez X2.</div>
+</div>
+
+<div class="tier green">🟢 BETTERS #2 — inny profil goli</div>
+<div class="card green">
+  <div class="card-head"><span class="card-title">Nocny ofensywny</span><span class="odds">~3.59</span></div>
+  <span class="tag">FREEBET SNR</span>
   <div class="match">Urugwaj – W. Zielonego Przylądka <span class="time">00:00</span></div>
   <div class="pick">Zwycięzca: <b>Urugwaj</b></div>
   <div class="pick">Liczba goli: <b>powyżej 1.5</b></div>
-  <div class="pick">Handicap: <b>Urugwaj -1.5</b></div>
-</div>
-
-<div class="card purple">
-  <div class="card-head"><span class="card-title">Banker Egipt</span><span class="odds">~3.0</span></div>
-  <span class="tag">FREEBET BETTERS #2</span>
   <div class="match">Nowa Zelandia – Egipt <span class="time">03:00</span></div>
   <div class="pick">Zwycięzca: <b>Egipt</b></div>
   <div class="pick">Liczba goli: <b>powyżej 1.5</b></div>
-  <div class="pick">Handicap: <b>Egipt -1.5</b></div>
+  <div class="why">Te same faworyci, ale na gole „powyżej" — przeciwny kierunek niż #1, żeby kupony się nie dublowały 1:1.</div>
 </div>
 
-<div class="tier green">🟢 POSTAW DZIŚ DO 00:10 — 4 freebety Fortuny na JUTRO (min 3.0) · różne mecze</div>
-
-<div class="card green">
-  <div class="card-head"><span class="card-title">Francja — pewniak</span><span class="odds">~3.0</span></div>
-  <span class="tag">FORTUNA #1</span>
-  <div class="match">Francja – Irak <span class="time">jutro 23:00</span></div>
-  <div class="pick">Zwycięzca: <b>Francja</b></div>
-  <div class="pick">Liczba goli: <b>powyżej 2.5</b></div>
-  <div class="pick">Handicap: <b>Francja -1.5</b></div>
-</div>
-
-<div class="card green">
-  <div class="card-head"><span class="card-title">Argentyna — pewniak</span><span class="odds">~3.0</span></div>
-  <span class="tag">FORTUNA #2</span>
-  <div class="match">Argentyna – Austria <span class="time">jutro 19:00</span></div>
-  <div class="pick">Zwycięzca: <b>Argentyna</b></div>
-  <div class="pick">Liczba goli: <b>powyżej 1.5</b></div>
-  <div class="pick">Handicap: <b>Argentyna -1.5</b></div>
-</div>
-
-<div class="card green">
-  <div class="card-head"><span class="card-title">Portugalia — pewniak</span><span class="odds">~3.0</span></div>
-  <span class="tag">FORTUNA #3</span>
-  <div class="match">Portugalia – Uzbekistan <span class="time">wt. 19:00</span></div>
-  <div class="pick">Zwycięzca: <b>Portugalia</b></div>
-  <div class="pick">Liczba goli: <b>powyżej 1.5</b></div>
-  <div class="pick">Handicap: <b>Portugalia -1.5</b></div>
-</div>
-
-<div class="card green">
-  <div class="card-head"><span class="card-title">Anglia — pewniak</span><span class="odds">~3.0</span></div>
-  <span class="tag">FORTUNA #4</span>
-  <div class="match">Anglia – Ghana <span class="time">wt. 22:00</span></div>
-  <div class="pick">Zwycięzca: <b>Anglia</b></div>
-  <div class="pick">Liczba goli: <b>powyżej 1.5</b></div>
-  <div class="pick">Handicap: <b>Anglia -1.5</b></div>
-</div>
-
-<div class="tier red">🔴 UNIKAĆ</div>
+<div class="tier red">🔴 UWAGA</div>
 <div class="card red">
-  <div class="red-item">⛔ <b>Dokładanie kolejnych kuponów na Belgię</b> — już 4 zależą od tego meczu (egg-basket).</div>
-  <div class="red-item">⛔ <b>Norwegia – Senegal</b> — Senegal wyżej w rankingu, realny rzut monetą. Nie na bankiera.</div>
-  <div class="red-item">⚠️ <b>Jordania – Algieria</b> — tylko jako świadomy value, nie jako pewniak.</div>
+  <div class="red-item">⚠️ Oba kupony dotykają tych samych 2 meczów — jak Urugwaj polegnie, oberwą oba.</div>
+  <div class="red-item">⛔ Nie dokładaj Belgii (już 4 kupony) ani Norwegii–Senegal (rzut monetą, jutro).</div>
+  <div class="red-item">💡 Chcesz pełną dywersyfikację? Rozbij na: #1 tylko Urugwaj, #2 tylko Egipt (single BetBuildery).</div>
 </div>
 
-<div class="tier">✅ WERDYKT</div>
-<div class="verdict">
-  <b>Dziś realnie 2 kupony</b> (betters, SNR) → <b>Urugwaj</b> i <b>Egipt</b>, osobno, bez Belgii.<br><br>
-  <b>4 freebety Fortuny postaw dziś do 00:10</b>, ale na <b>jutrzejsze pewniaki</b> (Francja, Argentyna, Portugalia, Anglia) — niezależne od dzisiejszych wyników.<br><br>
-  Razem 6 rozegranych, tylko 2 zależą od dzisiejszego wieczoru, <b>zero dodatkowego ryzyka Belgii</b>.
-</div>
-
-<div class="legend">
-  🟣 Dziś (SNR) · 🟢 Jutro (Fortuna, postaw do 00:10) · 🔴 Omijać<br>
-  18+. Graj odpowiedzialnie — to freebety, ale stawiaj tylko w ramach zabawy.
-</div>
+<div class="legend">🟣 Najpewniejszy · 🟢 Alternatywa · 🔴 Uwagi<br>18+. Graj odpowiedzialnie — to freebety, ale stawiaj tylko w ramach zabawy.</div>
 
 </body>
 </html>
